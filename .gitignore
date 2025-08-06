@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# TypeScript
+dist/
+*.tsbuildinfo
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
