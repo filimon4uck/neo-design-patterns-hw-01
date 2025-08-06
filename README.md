@@ -9,6 +9,7 @@ The project implements a simple library system using object-oriented principles 
 ### Implemented classes:
 
 - `Author` – represents a book author
+- `AbsatractBook` – represents an abstract book
 - `Book` / `EBook` – represents printed or electronic books
 - `Copy` – a physical or digital copy of a book with availability tracking
 - `Reader` – a library reader who can borrow and return copies
